@@ -1,0 +1,8 @@
+ipykernel
+python-dotenv
+langchain
+langchain_community
+langchain-text-splitters
+langchain_chroma
+langchain_groq
+streamlit
